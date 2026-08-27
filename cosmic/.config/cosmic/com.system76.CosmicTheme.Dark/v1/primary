@@ -1,0 +1,100 @@
+(
+    base: (
+        red: 0.15292811,
+        green: 0.15292811,
+        blue: 0.15292808,
+        alpha: 0.9,
+    ),
+    component: (
+        base: (
+            red: 0.21220893,
+            green: 0.21220893,
+            blue: 0.21220881,
+            alpha: 0.9,
+        ),
+        hover: (
+            red: 0.28888926,
+            green: 0.28888926,
+            blue: 0.2888891,
+            alpha: 0.90999997,
+        ),
+        pressed: (
+            red: 0.36607653,
+            green: 0.36607653,
+            blue: 0.3660764,
+            alpha: 0.91999996,
+        ),
+        selected: (
+            red: 0.28888926,
+            green: 0.28888926,
+            blue: 0.2888891,
+            alpha: 0.90999997,
+        ),
+        selected_text: (
+            red: 0.8901961,
+            green: 0.031372547,
+            blue: 0.27058855,
+            alpha: 1.0,
+        ),
+        focus: (
+            red: 0.8901961,
+            green: 0.031372547,
+            blue: 0.27058855,
+            alpha: 1.0,
+        ),
+        divider: (
+            red: 0.7913618,
+            green: 0.7913618,
+            blue: 0.7913618,
+            alpha: 0.2,
+        ),
+        on: (
+            red: 0.7913618,
+            green: 0.7913618,
+            blue: 0.7913618,
+            alpha: 1.0,
+        ),
+        disabled: (
+            red: 0.21220893,
+            green: 0.21220893,
+            blue: 0.21220881,
+            alpha: 0.45,
+        ),
+        on_disabled: (
+            red: 0.7913618,
+            green: 0.7913618,
+            blue: 0.7913618,
+            alpha: 0.65,
+        ),
+        border: (
+            red: 0.7432059,
+            green: 0.7432059,
+            blue: 0.7432057,
+            alpha: 1.0,
+        ),
+        disabled_border: (
+            red: 0.7432059,
+            green: 0.7432059,
+            blue: 0.7432057,
+            alpha: 0.5,
+        ),
+    ),
+    divider: (
+        red: 0.31436813,
+        green: 0.31436813,
+        blue: 0.31436807,
+        alpha: 0.91999996,
+    ),
+    on: (
+        red: 0.97342616,
+        green: 0.97342616,
+        blue: 0.97342604,
+        alpha: 1.0,
+    ),
+    small_widget: (
+        red: 0.20212594,
+        green: 0.202126,
+        blue: 0.2021259,
+        alpha: 0.25,
+    ),
+)
